@@ -19,7 +19,7 @@
 ||/api/articleComments/{article-comment-id}|GET|댓글 단일 조회|
 ||/api/article/{article-id}/articleComments|GET|게시글에 연관된 댓글 리스트 조회|
 ||/api/article/{article-id}/articleComments/{articleComments-id}|GET|게시글에 연관된 댓글 단건 조회|
-|/api/article/{article-id}/articleComments/{articleComments-id}|POST|게시글에 연관된 댓글 추가|
+||/api/article/{article-id}/articleComments/{articleComments-id}|POST|게시글에 연관된 댓글 추가|
 ||/api/article/{article-id}/articleComments/{articleComments-id}|PUT,PATCH|게시글에 연관된 댓글 수정|
 ||/api/article/{article-id}/articleComments/{articleComments-id}|DELETE|게시글에 연관된 댓글 삭제|
 
